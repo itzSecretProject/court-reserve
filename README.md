@@ -2,6 +2,51 @@
 
 Landing page for a tennis club, built with React and Vite.
 
+![Court Reserve landing page](docs/screenshots/desktop-overview.jpg)
+
+## Preview
+
+![Scrolling through the page](docs/screenshots/demo.gif)
+
+### Desktop
+
+<table>
+  <tr>
+    <td><img src="docs/screenshots/desktop-services.jpg" alt="Services" /></td>
+    <td><img src="docs/screenshots/desktop-coaches.jpg" alt="Coaches" /></td>
+  </tr>
+  <tr>
+    <td align="center">Services</td>
+    <td align="center">Coaches</td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/desktop-events.jpg" alt="Events" /></td>
+    <td><img src="docs/screenshots/desktop-testimonials.jpg" alt="Testimonials" /></td>
+  </tr>
+  <tr>
+    <td align="center">Events</td>
+    <td align="center">Testimonials</td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/desktop-cta.jpg" alt="Call to action" /></td>
+    <td><img src="docs/screenshots/desktop-footer.jpg" alt="Footer" /></td>
+  </tr>
+  <tr>
+    <td align="center">Call to action</td>
+    <td align="center">Footer</td>
+  </tr>
+</table>
+
+### Mobile
+
+<table>
+  <tr>
+    <td><img src="docs/screenshots/mobile-hero.jpg" alt="Mobile hero" width="260" /></td>
+    <td><img src="docs/screenshots/mobile-highlights.jpg" alt="Mobile highlights" width="260" /></td>
+    <td><img src="docs/screenshots/mobile-coaches.jpg" alt="Mobile coaches" width="260" /></td>
+  </tr>
+</table>
+
 ## Features
 
 - Responsive layout from mobile to wide desktop
