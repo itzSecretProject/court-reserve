@@ -1,0 +1,171 @@
+.footer {
+  margin-top: 120px;
+  padding-bottom: 32px;
+}
+
+.top {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr 1.2fr;
+  gap: 48px;
+  padding-top: 56px;
+  border-top: 1px solid var(--color-line);
+}
+
+.logo {
+  font-size: 25px;
+  letter-spacing: -0.035em;
+}
+
+.tagline {
+  max-width: 340px;
+  margin-top: 16px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--color-muted);
+}
+
+.newsletter {
+  max-width: 380px;
+  margin-top: 28px;
+}
+
+.field {
+  display: flex;
+  align-items: center;
+  padding: 5px 5px 5px 20px;
+  border-radius: var(--radius-pill);
+  background: var(--color-soft);
+  transition: box-shadow 0.2s ease;
+}
+
+.field:focus-within {
+  box-shadow: 0 0 0 2px rgb(56 188 255 / 0.35);
+}
+
+.field input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font-size: 15px;
+}
+
+.field input::placeholder {
+  color: var(--color-muted);
+}
+
+.field button {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--color-navy);
+  color: #fff;
+  transition: transform 0.25s var(--ease-out);
+}
+
+.field button:hover {
+  transform: rotate(45deg);
+}
+
+.thanks {
+  padding: 15px 0;
+  font-size: 15px;
+  color: var(--color-ink);
+}
+
+.column h3 {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--color-muted);
+}
+
+.column ul {
+  display: grid;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.column li,
+.column a {
+  font-size: 15px;
+  font-style: normal;
+}
+
+.column a {
+  transition: opacity 0.2s ease;
+}
+
+.column a:hover {
+  opacity: 0.6;
+}
+
+.wordmark {
+  margin-top: 72px;
+  font-size: clamp(64px, 14.2vw, 205px);
+  line-height: 0.85;
+  letter-spacing: -0.06em;
+  white-space: nowrap;
+  text-align: center;
+  color: var(--color-soft-hover);
+  user-select: none;
+}
+
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-top: 32px;
+  font-size: 14px;
+  color: var(--color-muted);
+}
+
+.socials {
+  display: flex;
+  gap: 24px;
+}
+
+.socials a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--color-ink);
+  transition: opacity 0.2s ease;
+}
+
+.socials a:hover {
+  opacity: 0.6;
+}
+
+@media (max-width: 1024px) {
+  .top {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .brand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 680px) {
+  .footer {
+    margin-top: 96px;
+  }
+
+  .top {
+    gap: 36px;
+    padding-top: 40px;
+  }
+
+  .wordmark {
+    margin-top: 48px;
+  }
+
+  .bottom {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+  }
+}
